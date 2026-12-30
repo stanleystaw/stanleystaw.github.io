@@ -20,7 +20,7 @@ Python · JavaScript · React · Next.js · Vue/Nuxt · Tailwind CSS · Node.js 
 
 ## Contact
 
-- Email : stanleystawa3@gmail.com
+- Email : stanleystawaca@gmail.com
 - Téléphone : +229 01 40 91 22 72
 - GitHub : https://github.com/stanleystaw
 - YouTube : https://www.youtube.com/@HistoireAi-r6p

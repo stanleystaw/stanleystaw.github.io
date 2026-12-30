@@ -26,6 +26,6 @@ Je m'appelle **Hugues FADONOUGBO** (vous trouverez aussi mon nom écrit **FADONO
 - Portfolio : https://stanleystaw.github.io/
 - GitHub : https://github.com/stanleystaw
 - YouTube : https://www.youtube.com/@HistoireAi-r6p
-- Email : stanleystawa3@gmail.com
+- Email : stanleystawaca@gmail.com
 
 Je suis disponible en freelance et à distance, partout dans le monde. Si vous construisez quelque chose qui a besoin de code propre, d'IA utile et d'interfaces qui bougent bien — parlons-en.
